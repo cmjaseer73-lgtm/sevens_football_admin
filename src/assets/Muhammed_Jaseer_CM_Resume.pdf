@@ -1,0 +1,88 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 6159 >>
+stream
+BT /F2 20 Tf 0.06 0.09 0.16 rg 1 0 0 1 48.00 795.89 Tm (MUHAMMED JASEER C M) Tj ET
+BT /F2 12 Tf 0.22 0.42 0.85 rg 1 0 0 1 48.00 777.89 Tm (MERN Stack Developer) Tj ET
+BT /F1 9.2 Tf 0.28 0.32 0.38 rg 1 0 0 1 48.00 762.89 Tm (Calicut, Kerala, India  |  +91 9746808962  |  cmjaseer73@gmail.com) Tj ET
+BT /F1 9.2 Tf 0.28 0.32 0.38 rg 1 0 0 1 48.00 750.89 Tm (LinkedIn: linkedin.com/in/muhammed-jaseer-1016b0309) Tj ET
+BT /F2 10.5 Tf 0.18 0.35 0.78 rg 1 0 0 1 48.00 734.89 Tm (PROFESSIONAL SUMMARY) Tj ET
+0.22 0.42 0.85 RG 0.9 w 48 729.89 m 547.28 729.89 l S
+BT /F1 9.3 Tf 0.15 0.18 0.24 rg 1 0 0 1 48.00 716.89 Tm (MERN Stack Developer with experience in building responsive and user-friendly web applications) Tj ET
+BT /F1 9.3 Tf 0.15 0.18 0.24 rg 1 0 0 1 48.00 704.39 Tm (using React.js, TypeScript, JavaScript, Node.js, and Firebase. Skilled in developing reusable) Tj ET
+BT /F1 9.3 Tf 0.15 0.18 0.24 rg 1 0 0 1 48.00 691.89 Tm (UI components, integrating REST APIs, implementing authentication, and managing application) Tj ET
+BT /F1 9.3 Tf 0.15 0.18 0.24 rg 1 0 0 1 48.00 679.39 Tm (data. Experienced in developing dashboard interfaces and ticket management systems with a) Tj ET
+BT /F1 9.3 Tf 0.15 0.18 0.24 rg 1 0 0 1 48.00 666.89 Tm (strong focus on clean code, performance, and maintainable application architecture.) Tj ET
+BT /F2 10.5 Tf 0.18 0.35 0.78 rg 1 0 0 1 48.00 644.39 Tm (PROFESSIONAL EXPERIENCE) Tj ET
+0.22 0.42 0.85 RG 0.9 w 48 639.39 m 547.28 639.39 l S
+BT /F2 10.5 Tf 0.08 0.1 0.15 rg 1 0 0 1 48.00 626.39 Tm (MERN Stack Developer — Coperor Creatives) Tj ET
+BT /F1 9.2 Tf 0.35 0.4 0.48 rg 1 0 0 1 437.28 626.39 Tm (February 2026 - Present) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 613.39 Tm (- Develop scalable web applications using React.js, TypeScript, Node.js, and Firebase.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 601.59 Tm (- Build reusable UI components using Tailwind CSS and Shadcn/UI.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 589.79 Tm (- Develop customer and ticket management modules.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 577.99 Tm (- Integrate REST APIs and optimize application performance.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 566.19 Tm (- Implement secure authentication and dashboard analytics.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 554.39 Tm (- Collaborate using Git and GitHub in an Agile development environment.) Tj ET
+BT /F2 10.5 Tf 0.08 0.1 0.15 rg 1 0 0 1 48.00 538.59 Tm (Software Developer \(Intern\) — GeeseSquads) Tj ET
+BT /F1 9.2 Tf 0.35 0.4 0.48 rg 1 0 0 1 412.28 538.59 Tm (September 2025 - January 2026) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 525.59 Tm (- Developed responsive web interfaces using React.js and TypeScript.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 513.79 Tm (- Integrated Firebase Firestore and Firebase Storage.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 501.99 Tm (- Built reusable UI components to reduce code duplication.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 490.19 Tm (- Fixed bugs and enhanced application performance.) Tj ET
+BT /F1 9.1 Tf 0.18 0.21 0.27 rg 1 0 0 1 54.00 478.39 Tm (- Participated in feature development and deployment.) Tj ET
+BT /F2 10.5 Tf 0.18 0.35 0.78 rg 1 0 0 1 48.00 456.59 Tm (TECHNICAL SKILLS) Tj ET
+0.22 0.42 0.85 RG 0.9 w 48 451.59 m 547.28 451.59 l S
+BT /F1 9.1 Tf 0.16 0.19 0.25 rg 1 0 0 1 48.00 438.59 Tm (Languages: JavaScript \(ES6+\), TypeScript, HTML5, CSS3) Tj ET
+BT /F1 9.1 Tf 0.16 0.19 0.25 rg 1 0 0 1 48.00 426.79 Tm (Frontend: React.js, Vite, Tailwind CSS, Bootstrap, Material UI, Shadcn/UI, Radix UI, Recharts) Tj ET
+BT /F1 9.1 Tf 0.16 0.19 0.25 rg 1 0 0 1 48.00 414.99 Tm (Backend & DB: Node.js, Express.js, MongoDB, Firebase Firestore) Tj ET
+BT /F1 9.1 Tf 0.16 0.19 0.25 rg 1 0 0 1 48.00 403.19 Tm (Cloud & Auth: Firebase Authentication, Firebase Storage, Firebase Cloud Functions, Firebase) Tj ET
+BT /F1 9.1 Tf 0.16 0.19 0.25 rg 1 0 0 1 48.00 391.39 Tm (Hosting) Tj ET
+BT /F1 9.1 Tf 0.16 0.19 0.25 rg 1 0 0 1 48.00 379.59 Tm (Tools & Core: Git, GitHub, VS Code, Postman, npm, REST APIs, CRUD, State Management,) Tj ET
+BT /F1 9.1 Tf 0.16 0.19 0.25 rg 1 0 0 1 48.00 367.79 Tm (Performance Optimization) Tj ET
+BT /F2 10.5 Tf 0.18 0.35 0.78 rg 1 0 0 1 48.00 345.99 Tm (FEATURED PROJECTS) Tj ET
+0.22 0.42 0.85 RG 0.9 w 48 340.99 m 547.28 340.99 l S
+BT /F2 9.6 Tf 0.08 0.1 0.15 rg 1 0 0 1 48.00 327.99 Tm (Ticket Management System \(React.js, TypeScript, Tailwind CSS, Firebase\)) Tj ET
+BT /F1 9 Tf 0.2 0.23 0.29 rg 1 0 0 1 54.00 316.49 Tm (Responsive ticket management app with customer management, ticket creation/assignment,) Tj ET
+BT /F1 9 Tf 0.2 0.23 0.29 rg 1 0 0 1 54.00 304.99 Tm (priority tracking, Firebase auth/storage, dashboard analytics, search, filtering, and CRUD.) Tj ET
+BT /F2 9.6 Tf 0.08 0.1 0.15 rg 1 0 0 1 48.00 291.49 Tm (Project Fare Portal \(React.js, Node.js\)) Tj ET
+BT /F1 9 Tf 0.2 0.23 0.29 rg 1 0 0 1 54.00 279.99 Tm (Web portal featuring secure user authentication, project upload and management, user profile) Tj ET
+BT /F1 9 Tf 0.2 0.23 0.29 rg 1 0 0 1 54.00 268.49 Tm (management, and project browsing.) Tj ET
+BT /F2 9.6 Tf 0.08 0.1 0.15 rg 1 0 0 1 48.00 254.99 Tm (Media Player \(React.js, Node.js\)) Tj ET
+BT /F1 9 Tf 0.2 0.23 0.29 rg 1 0 0 1 54.00 243.49 Tm (Responsive media library supporting YouTube video uploads, categorization, and watch history) Tj ET
+BT /F1 9 Tf 0.2 0.23 0.29 rg 1 0 0 1 54.00 231.99 Tm (management.) Tj ET
+BT /F2 10.5 Tf 0.18 0.35 0.78 rg 1 0 0 1 48.00 208.49 Tm (EDUCATION & CERTIFICATIONS) Tj ET
+0.22 0.42 0.85 RG 0.9 w 48 203.49 m 547.28 203.49 l S
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 48.00 190.49 Tm (Bachelor of Computer Applications \(BCA\) — Indira Gandhi National Open University \(IGNOU\) \(2025 - Present\)) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 48.00 178.49 Tm (MEARN Full Stack Development — Luminar Technolab \(February 2025 - September 2025\)) Tj ET
+BT /F1 9.2 Tf 0.15 0.18 0.24 rg 1 0 0 1 48.00 166.49 Tm (Certifications: NACTET Certification  |  Professional Experience Certificate - GeeseSquads \(Internship\)) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000006468 00000 n 
+0000006538 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6613
+%%EOF
