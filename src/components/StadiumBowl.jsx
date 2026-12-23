@@ -1,15 +1,19 @@
 import FootballPitch from './FootballPitch';
 
+const BLEACHER_TEXTURE = {
+  backgroundImage:
+    'repeating-linear-gradient(0deg, rgba(255,255,255,0.03) 0px, rgba(255,255,255,0.03) 1px, transparent 1px, transparent 7px)',
+};
+
 /**
- * Arranges stadium stancas around a central Sevens football ground
- * in North, West, East, South, and VIP gallery zones.
+ * Floodlit, curved stadium-bowl layout arranging stancas around a central
+ * Sevens football pitch in North, West, East, South, and VIP gallery zones.
  *
  * @param {object} props
  * @param {Array<object>} props.stancas - List of stanca objects containing a `position` field.
  * @param {(stanca: object, options: { vertical: boolean }) => React.ReactNode} props.renderStanca - Render prop for each stanca item.
- * @param {'light' | 'dark'} [props.theme='light'] - Visual theme for container and zone labels.
  */
-export default function StadiumBowl({ stancas, renderStanca, theme = 'light' }) {
+export default function StadiumBowl({ stancas, renderStanca }) {
   const byPos = {
     North: stancas.filter((s) => s.position === 'North'),
     South: stancas.filter((s) => s.position === 'South'),
@@ -17,16 +21,6 @@ export default function StadiumBowl({ stancas, renderStanca, theme = 'light' }) 
     East: stancas.filter((s) => s.position === 'East'),
     VIP: stancas.filter((s) => s.position === 'VIP'),
   };
-
-  const isDark = theme === 'dark';
-  const bowlCls = isDark
-    ? 'border-slate-800 bg-slate-950 shadow-xl'
-    : 'border-slate-200 bg-slate-50/80 shadow-sm';
-  const labelCls = isDark ? 'text-slate-400' : 'text-slate-500';
-  const vipCls = isDark
-    ? 'border-amber-500/30 bg-amber-950/20'
-    : 'border-amber-300/70 bg-amber-50/60';
-  const vipLabelCls = isDark ? 'text-amber-300' : 'text-amber-700';
 
   const pitchColSpan =
     byPos.West.length > 0 && byPos.East.length > 0
@@ -38,57 +32,99 @@ export default function StadiumBowl({ stancas, renderStanca, theme = 'light' }) 
   const sideColSpan = byPos.West.length > 0 && byPos.East.length > 0 ? 'lg:col-span-3' : 'lg:col-span-4';
 
   return (
-    <div className={`grid gap-3`}>
-      {byPos.North.length > 0 && (
-        <div className="gap-2 mx-auto w-1/3">
-          
-          <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:grid-cols-none">
-            {byPos.North.map((s) => renderStanca(s, { vertical: false }))}
-          </div>
-        </div>
-      )}
+    <div className="relative overflow-hidden rounded-[2.5rem] border border-slate-700/80 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-900 p-4 shadow-2xl sm:p-6">
+      {/* Subtle 4-corner stadium floodlight glow */}
+      <div
+        className="pointer-events-none absolute inset-0 opacity-70"
+        style={{
+          background:
+            'radial-gradient(circle at 8% 8%, rgba(56,189,248,0.14), transparent 28%), radial-gradient(circle at 92% 8%, rgba(56,189,248,0.14), transparent 28%), radial-gradient(circle at 8% 92%, rgba(16,185,129,0.12), transparent 28%), radial-gradient(circle at 92% 92%, rgba(16,185,129,0.12), transparent 28%)',
+        }}
+      />
 
-      <div className="flex justify-center gap-5 items-stretch ">
-        {byPos.West.length > 0 && (
-          <div className={`w-1/3 flex flex-col my-5 justify-center ${sideColSpan}`}>
-            
-            <div className="grid flex-1 gap-2.5">
-              {byPos.West.map((s) => renderStanca(s, { vertical: true }))}
+      {/* Inner stadium bowl ring */}
+      <div className="relative z-10 grid gap-3.5 rounded-[2rem] border border-slate-800/90 bg-slate-900/50 p-3 backdrop-blur-sm sm:p-4">
+        {/* North Stand Tier */}
+        {byPos.North.length > 0 && (
+          <div
+            className="grid gap-2 rounded-t-[1.5rem] rounded-b-xl border border-slate-800 bg-slate-950/70 p-2.5"
+            style={BLEACHER_TEXTURE}
+          >
+            <p className="text-center text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">
+              North Stand
+            </p>
+            <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:grid-cols-none">
+              {byPos.North.map((s) => renderStanca(s, { vertical: false }))}
             </div>
           </div>
         )}
 
-        <div className={`flex lg:col-span-6 items-center ${pitchColSpan}`}>
-          <FootballPitch />
+        {/* Middle Tier: West Stand | Sevens Football Ground | East Stand */}
+        <div className="grid items-stretch gap-3 lg:grid-cols-12">
+          {byPos.West.length > 0 && (
+            <div
+              className={`flex flex-col justify-center gap-2 rounded-xl border border-slate-800 bg-slate-950/70 p-2.5 ${sideColSpan}`}
+              style={BLEACHER_TEXTURE}
+            >
+              <p className="text-center text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">
+                West Stand
+              </p>
+              <div className="grid flex-1 gap-2.5">
+                {byPos.West.map((s) => renderStanca(s, { vertical: true }))}
+              </div>
+            </div>
+          )}
+
+          {/* Track Apron + Pitch */}
+          <div className={`flex items-center rounded-2xl border border-slate-800/80 bg-slate-950/50 p-2 ${pitchColSpan}`}>
+            <FootballPitch />
+          </div>
+
+          {byPos.East.length > 0 && (
+            <div
+              className={`flex flex-col justify-center gap-2 rounded-xl border border-slate-800 bg-slate-950/70 p-2.5 ${sideColSpan}`}
+              style={BLEACHER_TEXTURE}
+            >
+              <p className="text-center text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">
+                East Stand
+              </p>
+              <div className="grid flex-1 gap-2.5">
+                {byPos.East.map((s) => renderStanca(s, { vertical: true }))}
+              </div>
+            </div>
+          )}
         </div>
 
-        {byPos.East.length > 0 && (
-          <div className={`w-1/3 flex flex-col justify-center my-5 ${sideColSpan}`}>
-           
-            <div className="grid flex-1 gap-2.5">
-              {byPos.East.map((s) => renderStanca(s, { vertical: true }))}
+        {/* South Stand Tier */}
+        {byPos.South.length > 0 && (
+          <div
+            className="grid gap-2 rounded-b-[1.5rem] rounded-t-xl border border-slate-800 bg-slate-950/70 p-2.5"
+            style={BLEACHER_TEXTURE}
+          >
+            <p className="text-center text-[10px] font-bold uppercase tracking-[0.2em] text-slate-400">
+              South Stand
+            </p>
+            <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:grid-cols-none">
+              {byPos.South.map((s) => renderStanca(s, { vertical: false }))}
+            </div>
+          </div>
+        )}
+
+        {/* VIP Enclosure Tier */}
+        {byPos.VIP.length > 0 && (
+          <div
+            className="grid gap-2 rounded-2xl border border-amber-500/35 bg-gradient-to-r from-amber-950/40 via-amber-900/20 to-amber-950/40 p-3"
+            style={BLEACHER_TEXTURE}
+          >
+            <p className="text-center text-[10px] font-bold uppercase tracking-[0.22em] text-amber-300">
+              VIP Enclosure
+            </p>
+            <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:grid-cols-none">
+              {byPos.VIP.map((s) => renderStanca(s, { vertical: false }))}
             </div>
           </div>
         )}
       </div>
-
-      {byPos.South.length > 0 && (
-        <div className="grid gap-2 w-1/3 mx-auto">
-          
-          <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:grid-cols-none">
-            {byPos.South.map((s) => renderStanca(s, { vertical: false }))}
-          </div>
-        </div>
-      )}
-
-      {byPos.VIP.length > 0 && (
-        <div className={`mt-1 grid gap-2 rounded-xl w-1/2 mx-auto`}>
-          
-          <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-flow-col lg:auto-cols-fr lg:grid-cols-none">
-            {byPos.VIP.map((s) => renderStanca(s, { vertical: false }))}
-          </div>
-        </div>
-      )}
     </div>
   );
 }

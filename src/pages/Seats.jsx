@@ -350,11 +350,18 @@ export default function Seats() {
                 </div>
 
                 {/* Seat Capacity Adjustment Controls */}
-                <div className="rounded-lg border border-slate-200 bg-slate-50 p-3">
-                  <p className="mb-2 text-xs font-semibold uppercase tracking-wide text-slate-600">
+                <div className="rounded-xl border border-slate-200 bg-gradient-to-b from-slate-50 to-white p-3.5 shadow-sm">
+                  <p className="mb-2.5 text-xs font-semibold uppercase tracking-wide text-slate-600">
                     Adjust Seat Capacity
                   </p>
                   <div className="flex flex-wrap items-center gap-1.5">
+                    <button
+                      type="button"
+                      className="alt flex items-center gap-0.5 px-2 py-1 text-xs"
+                      onClick={() => adjustCapacity(selected, selected.total - 50)}
+                    >
+                      <Minus size={12} /> 50
+                    </button>
                     <button
                       type="button"
                       className="alt flex items-center gap-0.5 px-2 py-1 text-xs"
@@ -397,6 +404,13 @@ export default function Seats() {
                       onClick={() => adjustCapacity(selected, selected.total + 10)}
                     >
                       <Plus size={12} /> 10
+                    </button>
+                    <button
+                      type="button"
+                      className="alt flex items-center gap-0.5 px-2 py-1 text-xs"
+                      onClick={() => adjustCapacity(selected, selected.total + 50)}
+                    >
+                      <Plus size={12} /> 50
                     </button>
                   </div>
                   <p className="mt-2 text-[11px] text-slate-500">
